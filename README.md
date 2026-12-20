@@ -1,16 +1,30 @@
-## Hi there 👋
+# Sophia Brooks
 
-<!--
-**sophiabrooks853/sophiabrooks853** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer** · TypeScript · React · Node.js · Go · PostgreSQL
 
-Here are some ideas to get you started:
+I build web applications end to end — from UI and API design to databases, testing, and deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+
+**Frontend**
+React · Next.js · TypeScript · Tailwind CSS · Vite
+
+**Backend**
+Node.js · Express · NestJS · Go · Python (FastAPI) · GraphQL · REST
+
+**Data & Infra**
+PostgreSQL · Redis · MongoDB · Prisma · Docker · GitHub Actions · AWS
+
+## Currently
+
+- Building SaaS dashboards and internal tools
+- Writing clean, tested APIs and developer-friendly documentation
+- Exploring distributed systems and observability
+
+## Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sophiabrooks853&show_icons=true&hide_title=true)
+
+---
+
+*Open to collaboration on web and open-source projects.*
